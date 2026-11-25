@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Ely AI</title>
+<style>
+  :root {
+    --ink: #17130f;
+    --ink-soft: #4a423a;
+    --paper: #f7f4ef;
+    --rule: #d8cfc2;
+    --ember: #b23a1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+  header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  h1 {
+    font-size: 2.1rem;
+    line-height: 1.15;
+    margin: 0 0 0.6rem;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.75rem 0 0.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    letter-spacing: -0.005em;
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 {
+    font-size: 1rem;
+    margin: 1.75rem 0 0.5rem;
+    color: var(--ink);
+  }
+  p, li { color: var(--ink-soft); }
+  p { margin: 0 0 1rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  li { margin-bottom: 0.5rem; }
+  a { color: var(--ember); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+  strong { color: var(--ink); font-weight: 600; }
+  .contact {
+    margin-top: 3rem;
+    padding: 1.25rem 1.5rem;
+    background: #fff;
+    border-left: 3px solid var(--ember);
+  }
+  .contact p:last-child { margin-bottom: 0; }
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    .wrap { padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy for Ely AI</h1>
+  <p class="meta">Zeenith Base LLC · Last updated: 26 November 2026</p>
+</header>
+
+<p>Ely AI is an Android app published by Zeenith Base LLC, a company based in New Mexico, USA ("we", "us"). It lets you chat with a choice of AI models, send photos for the AI to analyse, and use voice input. This policy explains what information the app handles, where it goes, how long it is kept, and what choices you have. Please also read our <a href="elyai-terms.html">Terms of Use</a>.</p>
+
+<h2>The short version</h2>
+
+<ul>
+  <li><strong>No account, no name, no email.</strong> Ely signs you in automatically with an anonymous ID. We never ask who you are.</li>
+  <li><strong>Your chat history stays on your phone.</strong> Our server passes your messages to the AI model and does not save them.</li>
+  <li><strong>Your messages and photos are processed by AI providers</strong> through OpenRouter, under their own policies (see below).</li>
+  <li><strong>The app is free and shows ads.</strong> Our advertising partners collect device information, including your advertising ID, and ask for your consent where the law requires it.</li>
+</ul>
+
+<h2>Information you give the app</h2>
+
+<h3>Chat messages</h3>
+<p>When you send a message, the app sends it to our server together with the earlier messages of the same conversation (so the AI has context), any custom instructions you set in Settings, the model, tool or expert you chose, and your app language. Our server adds a system prompt and forwards the conversation to the AI model through OpenRouter. The reply streams back to your phone.</p>
+<p><strong>Our server does not store the text of your messages or of the AI's replies, and does not write them to its logs.</strong> It only records usage information, described under "Information collected automatically".</p>
+
+<h3>Photos</h3>
+<p>You can attach a photo from your gallery (Ely uses the Android photo picker and never gets access to your whole gallery). Before sending, the app re-encodes the photo as a new JPEG of at most 1024 pixels. This also removes the photo's metadata, such as GPS location and camera details. The photo is sent with your message and handled the same way: forwarded to the AI model, not stored by our server. Ely does not use your camera directly, and it has no document-upload feature: text you paste into a chat is treated like any other message.</p>
+
+<h3>Voice input</h3>
+<p>When you use the microphone, speech recognition is performed by your phone's speech service (on most Android phones this is provided by Google), under that provider's terms. Depending on your device and settings, that service may process your audio on its servers. <strong>Ely never receives or records your audio</strong>: it only receives the recognised text, which then becomes a normal chat message. Spoken replies in voice mode are produced by your phone's text-to-speech engine.</p>
+
+<h3>Reports</h3>
+<p>If you report an AI reply, the app sends us your anonymous ID, the model, the reason you chose, any details you type, and an excerpt of the reported reply. We keep reports to improve safety and quality. A copy is also kept on your phone.</p>
+
+<h2>Information collected automatically</h2>
+
+<h3>Anonymous sign-in and app integrity (Firebase)</h3>
+<p>Ely uses Google Firebase Authentication to give each installation an anonymous user ID, so our server can apply daily message limits and remember which models you unlocked. This ID is not linked to your name, email or Google account. Ely also uses Firebase App Check, which uses Google Play Integrity to confirm that requests come from a genuine copy of the app on a genuine device.</p>
+
+<h3>Usage records on our server</h3>
+<p>Our server runs on Cloudflare Workers with a Cloudflare D1 database. For each request it may record:</p>
+<ul>
+  <li>Daily counters linked to your anonymous ID: messages sent per day and per model, extra messages earned, images used, and models unlocked with their expiry time.</li>
+  <li>Rewarded-ad records: the ad's transaction ID, your anonymous ID, the reward type, the model concerned and the time, so each reward can be used only once.</li>
+  <li>A request log with a shortened one-way hash of your anonymous ID, the model, the status, the number of tokens, the cost, and your country (provided by Cloudflare from your IP address).</li>
+  <li>An ad-revenue log, sent by the app when an ad is shown: the ad format, ad network, the estimated revenue and currency, a hashed version of your anonymous ID, and your country.</li>
+  <li>To prevent abuse, a keyed hash of your IP address that changes every day, used to count requests per network per day. We do not store your IP address itself.</li>
+</ul>
+<p>Cloudflare processes your IP address and standard request data to deliver and protect the service, as described in the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a>.</p>
+
+<h3>Analytics</h3>
+<p>Ely includes Google Analytics for Firebase. It automatically collects standard app usage events (such as first open and sessions), the app instance ID, device and app details, approximate location derived from your IP address and, where available, your advertising ID. The app also sends an event to Firebase each time an ad is shown, with the ad format, network and revenue. We use this to understand how the app is used and whether ads cover its running costs. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>.</p>
+<p>Ely does not include a crash-reporting SDK.</p>
+
+<h2>AI models and providers</h2>
+
+<p>Ely sends your conversation through <strong>OpenRouter</strong> (OpenRouter, Inc., USA), which routes it to a company that hosts the chosen model. The models offered include models created by OpenAI, Google, Anthropic, Mistral AI, Alibaba (Qwen), DeepSeek, Z.ai (GLM), Microsoft, MiniMax, NVIDIA, inclusionAI, Xiaomi and Moonshot AI. The "Dynamic Chat" option uses Google Gemma and OpenAI open-weight models. The list in the app may change over time.</p>
+<p>OpenRouter chooses the hosting company for each request, mainly by price. That company may be the model's creator or another provider, and may be located in the United States, China or another country. These providers process your messages and photos to generate the reply and may keep them, under their own policies, for example for safety monitoring. <strong>Some free model versions are served by providers that may log prompts and use them to improve their models.</strong> Please do not send sensitive personal information, such as health, financial or identity details, or information about other people, that you would not want a third party to see. See the <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">OpenRouter privacy policy</a>.</p>
+
+<h2>Advertising</h2>
+
+<p>Ely is free and shows full-screen ads (app-open, interstitial and rewarded ads). Some ads are optional and give you something in return, such as unlocking a model for 24 hours or extra messages; they are always announced before they play. Ads are delivered by <strong>Google AdMob</strong>, which can also request ads from <strong>Meta Audience Network</strong>, <strong>Pangle</strong> (ByteDance) and <strong>Yandex Mobile Ads</strong>. To serve ads, limit how often you see them, prevent fraud and measure results, these partners may collect:</p>
+<ul>
+  <li>Your device's advertising ID and other device identifiers</li>
+  <li>Device model, operating system version, language and network information</li>
+  <li>Approximate location, derived from your IP address</li>
+  <li>Which ads you were shown and how you interacted with them</li>
+</ul>
+<p>This data is collected by the ad partners under their own privacy policies, not by us:</p>
+<ul>
+  <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">Google (AdMob): how Google uses data from partner apps</a></li>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta (Audience Network)</a></li>
+  <li><a href="https://www.pangleglobal.com/privacy/enduser-en" target="_blank" rel="noopener">Pangle</a></li>
+  <li><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">Yandex</a></li>
+</ul>
+
+<h3>Consent</h3>
+<p>Ely uses Google's consent tool (the User Messaging Platform). If you are in the European Economic Area, the United Kingdom or Switzerland, it asks for your choice the first time you open the app, before any ad is requested. If you decline, Google and its partners show ads without personalising them and with limited use of your data. Ely passes your choice to the ad networks that need it. You can change your choice at any time in <strong>Settings → Ad privacy</strong>, which appears whenever your region requires it. Where US state privacy laws apply, Ely respects an opt-out of the sale or sharing of personal information and passes it to the ad networks.</p>
+
+<h2>Information stored on your phone</h2>
+
+<p>Your conversations, messages, favourites and reports are stored in a database on your phone. For a photo you sent, the app stores only a link to it, not a copy. Your settings (language, custom instructions, text size, dark mode) and some ad information (install date, number of sessions) are also stored on your phone. We cannot see this data.</p>
+<p>You can delete a conversation in History. Uninstalling the app, or clearing its data in Android settings, deletes everything Ely stored on your phone and gives you a new anonymous ID. If Android backup is turned on, your phone may include Ely's local data in your Google account backup, under Google's control.</p>
+
+<h2>Your choices</h2>
+
+<ul>
+  <li><strong>Ads:</strong> manage your consent in <strong>Settings → Ad privacy</strong> when shown. You can reset or delete your advertising ID in <strong>Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong>) on Android.</li>
+  <li><strong>Voice:</strong> voice input is optional and asks for microphone permission. You can withdraw it in Android settings.</li>
+  <li><strong>Notifications:</strong> optional, and only turned on if you allow them.</li>
+  <li><strong>Local data:</strong> delete conversations in History, or clear the app's data to remove everything at once.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
+
+<p>Our server does not keep your messages or photos. The usage records, rewards, unlocks, reports and logs described above are kept on our server while the service operates, to apply limits, prevent abuse and manage costs. We do not currently delete them automatically. The country and hashes they contain do not directly identify you. Data held by Firebase, OpenRouter, AI providers and ad partners is kept according to their own policies, linked above.</p>
+<p>You can ask us to delete your data, or exercise any other privacy right you have under the law of your country, such as access, correction or objection, by writing to <strong>contact@zeenithbase.com</strong>. Because Ely has no accounts, we usually cannot tell which records belong to you from your name or email. We will explain what we can do and delete everything we can link to you. Clearing the app's data also cuts the link between your phone and the records stored under your previous anonymous ID.</p>
+
+<h2>Security</h2>
+
+<p>All communication between the app and our server uses encrypted connections (HTTPS). Every request is authenticated with your anonymous Firebase ID and checked with Firebase App Check. Our AI provider keys are stored only on the server, never in the app. No system is perfectly secure, but we limit what we keep in the first place.</p>
+
+<h2>International transfers</h2>
+
+<p>Zeenith Base LLC is located in the United States, and our service providers operate in the United States and other countries, including China for some AI model providers. Your information may therefore be processed outside your country. Where the law requires it, these transfers rely on safeguards such as the providers' standard contractual clauses.</p>
+
+<h2>Children</h2>
+
+<p>Ely AI is not directed to children under 13, and you must be at least 13 years old to use it. If the law of your country sets a higher age for consenting to data processing (up to 16 in some European countries), you need permission from a parent or guardian. We do not knowingly collect personal information from children under 13. If you believe a child has used the app, contact us and we will delete what we can link to that child.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If this policy changes, the updated version will be posted at this same address with a new date at the top. Continuing to use the app after a change means you accept the updated policy.</p>
+
+<div class="contact">
+  <h2 style="border-top:none;padding-top:0;margin-top:0;">Contact</h2>
+  <p>Questions about this policy, or requests about your data:</p>
+  <p><strong>contact@zeenithbase.com</strong><br>
+  Zeenith Base LLC, New Mexico, USA</p>
+</div>
+
+</div>
+</body>
+</html>
