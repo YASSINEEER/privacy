@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Kovii AI</title>
+<style>
+  :root {
+    --ink: #17130f;
+    --ink-soft: #4a423a;
+    --paper: #f7f4ef;
+    --rule: #d8cfc2;
+    --ember: #b23a1c;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.5rem 6rem;
+  }
+  header {
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 1.5rem;
+    margin-bottom: 3rem;
+  }
+  h1 {
+    font-size: 2.1rem;
+    line-height: 1.15;
+    margin: 0 0 0.6rem;
+    letter-spacing: -0.01em;
+  }
+  .meta {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 0.85rem;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+  h2 {
+    font-size: 1.15rem;
+    margin: 2.75rem 0 0.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--rule);
+    letter-spacing: -0.005em;
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  h3 {
+    font-size: 1rem;
+    margin: 1.75rem 0 0.5rem;
+    color: var(--ink);
+  }
+  p, li { color: var(--ink-soft); }
+  p { margin: 0 0 1rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+  li { margin-bottom: 0.5rem; }
+  a { color: var(--ember); text-decoration-thickness: 1px; text-underline-offset: 2px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+  strong { color: var(--ink); font-weight: 600; }
+  .contact {
+    margin-top: 3rem;
+    padding: 1.25rem 1.5rem;
+    background: #fff;
+    border-left: 3px solid var(--ember);
+  }
+  .contact p:last-child { margin-bottom: 0; }
+  @media (max-width: 480px) {
+    body { font-size: 17px; }
+    .wrap { padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-size: 1.7rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Privacy Policy for Kovii AI</h1>
+  <p class="meta">Zeenith Base LLC · Last updated: 8 December 2026</p>
+</header>
+
+<p>Kovii AI (Android package <strong>com.kovii.ai.chat.zeenith</strong>) is an app published by Zeenith Base LLC, a company based in New Mexico, USA ("we", "us"). It offers a daily feed of short cards, a chat with several AI models, and rewards such as coins, a daily check-in streak and levels. This policy explains what information the app handles, where it goes, how long it is kept, and what choices you have.</p>
+
+<h2>The short version</h2>
+
+<ul>
+  <li><strong>No account, no name, no email.</strong> Kovii signs you in automatically with an anonymous ID. We never ask who you are.</li>
+  <li><strong>We do not store your chat messages.</strong> Our server passes them to the AI model and keeps no copy. They are processed by AI providers through OpenRouter, under their own policies (see below).</li>
+  <li><strong>Your coins, streak and progress stay on your phone.</strong></li>
+  <li><strong>The app is free and shows ads.</strong> Our advertising partners collect device information, including your advertising ID, and ask for your consent where the law requires it.</li>
+</ul>
+
+<h2>Anonymous sign-in (Firebase)</h2>
+
+<p>Kovii uses Google Firebase Authentication to give each installation an <strong>anonymous user ID</strong>. The app sends a token for this ID with every request to our server, so the server can check that the request comes from the app and apply a daily message limit. The ID is not linked to your name, email, phone number or Google account. Firebase processes your IP address and device information to provide this service; see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase privacy information</a>.</p>
+<p>Kovii does not include analytics or crash-reporting tools.</p>
+
+<h2>Chat messages and AI models</h2>
+
+<p>When you send a message, the app sends it to our server together with up to ten earlier messages of the same conversation (so the AI has context), the model you chose and your app language. Our server runs on <strong>Cloudflare Workers</strong>. It forwards the conversation to the chosen AI model through <strong>OpenRouter</strong> (OpenRouter, Inc., USA), and the reply streams back to your phone.</p>
+<p><strong>Our server does not store the text of your messages or of the AI's replies, and does not write them to its logs.</strong> When something goes wrong, it logs only technical details such as an error code and the model route, never message content.</p>
+<p>OpenRouter routes each request to a company that hosts the chosen model. The models offered include models created by Google, OpenAI, Anthropic, NVIDIA, DeepSeek, Mistral AI, Alibaba (Qwen) and Z.ai (GLM); the list in the app may change over time. The hosting company may be the model's creator or another provider, located in the United States, China or another country. These providers process your messages to generate the reply and may keep them under their own policies, for example for safety monitoring. <strong>Some free model versions are served by providers that may log prompts and use them to improve their models.</strong> Please do not send sensitive personal information, such as health, financial or identity details, or information about other people. See the <a href="https://openrouter.ai/privacy" target="_blank" rel="noopener">OpenRouter privacy policy</a>.</p>
+<p>The app does not keep a chat history: a conversation lives only in memory while the app is open, and it is gone when you start a new chat or the app is closed.</p>
+
+<h2>Information on our server</h2>
+
+<ul>
+  <li><strong>A daily message counter</strong> per anonymous ID: today's date and the number of messages sent, used to enforce the daily limit. It is replaced every day and contains no message content.</li>
+  <li><strong>The daily feed</strong> (facts, quizzes, tips and polls) is the same for everyone and contains no personal data. The app asks for it with your app language only.</li>
+</ul>
+<p>Cloudflare processes your IP address and standard request data to deliver and protect the service, as described in the <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare privacy policy</a>. We do not store your IP address.</p>
+
+<h2>Information stored on your phone</h2>
+
+<p>Your coin balance, daily check-in and streak, experience points and level, lucky-wheel spins, quiz answers, premium-model unlock time and the date you first opened the app are stored on your phone. The app also keeps a copy of the model list and of today's feed so it works offline. We cannot see this data, and coins have no cash value.</p>
+<p>Uninstalling the app, or clearing its data in Android settings, deletes everything Kovii stored on your phone and gives you a new anonymous ID. If Android backup is turned on, your phone may include Kovii's local data in your Google account backup, under Google's control.</p>
+
+<h2>Advertising</h2>
+
+<p>Kovii is free and shows full-screen ads: interstitial ads, and rewarded video ads that you choose to watch in exchange for coins or other rewards (some are offered at natural breaks with a short countdown and a "No thanks" button). Ads are delivered by <strong>Unity LevelPlay</strong> (Unity Technologies, including <strong>ironSource Ads</strong>), which can also request ads from <strong>Meta Audience Network</strong> and <strong>Yandex Mobile Ads</strong>. To serve ads, limit how often you see them, prevent fraud and measure results, these partners may collect:</p>
+<ul>
+  <li>Your device's advertising ID and other device identifiers</li>
+  <li>Device model, operating system version, language and network information</li>
+  <li>Approximate location, derived from your IP address</li>
+  <li>Which ads you were shown and how you interacted with them</li>
+</ul>
+<p>This data is collected by the ad partners under their own privacy policies, not by us:</p>
+<ul>
+  <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">Unity (LevelPlay and ironSource Ads)</a></li>
+  <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">Meta (Audience Network)</a></li>
+  <li><a href="https://yandex.com/legal/confidential/" target="_blank" rel="noopener">Yandex</a></li>
+</ul>
+
+<h3>Consent</h3>
+<p>Kovii uses Google's consent tool, the <strong>User Messaging Platform (UMP)</strong>. If you are in the European Economic Area, the United Kingdom or Switzerland, it asks for your choice the first time you open the app, and no ads are loaded before that. If you decline, the ad partners show ads without personalising them and with limited use of your data. Where US state privacy laws apply, Kovii respects an opt-out of the sale or sharing of personal information. Kovii passes your choice to Unity LevelPlay, which forwards it to the ad networks. You can change your choice at any time in <strong>Rewards → Settings → Privacy options</strong>, which appears whenever your region requires it. Google processes data for this consent tool under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>; Google AdMob is used only for this consent form, not to show ads.</p>
+
+<h2>Your choices</h2>
+
+<ul>
+  <li><strong>Ads:</strong> manage your consent in <strong>Privacy options</strong> when shown. You can reset or delete your advertising ID in <strong>Settings → Google → Ads</strong> (or <strong>Settings → Privacy → Ads</strong>) on Android.</li>
+  <li><strong>Local data:</strong> clear the app's data or uninstall it to remove everything at once.</li>
+</ul>
+
+<h2>Retention and deletion</h2>
+
+<p>Our server does not keep your messages. The daily message counter is overwritten each day. Data held by Firebase, Cloudflare, OpenRouter, AI providers and ad partners is kept according to their own policies, linked above.</p>
+<p>You can ask us to delete your data, or exercise any other privacy right you have under the law of your country, such as access, correction or objection, by writing to <strong>contact@zeenithbase.com</strong>. Because Kovii has no accounts, we usually cannot tell which records belong to you from your name or email. We will explain what we can do and delete everything we can link to you. Clearing the app's data also cuts the link between your phone and your previous anonymous ID.</p>
+
+<h2>Security</h2>
+
+<p>All communication between the app and our server uses encrypted connections (HTTPS), and every request is authenticated with your anonymous Firebase ID. Our AI provider keys are stored only on the server, never in the app. No system is perfectly secure, but we limit what we keep in the first place.</p>
+
+<h2>International transfers</h2>
+
+<p>Zeenith Base LLC is located in the United States, and our service providers operate in the United States and other countries, including China for some AI model providers and Russia for Yandex. Your information may therefore be processed outside your country. Where the law requires it, these transfers rely on safeguards such as the providers' standard contractual clauses.</p>
+
+<h2>Children</h2>
+
+<p>Kovii AI is not directed to children under 13, and you must be at least 13 years old to use it. If the law of your country sets a higher age for consenting to data processing (up to 16 in some European countries), you need permission from a parent or guardian. We do not knowingly collect personal information from children under 13. If you believe a child has used the app, contact us and we will delete what we can link to that child.</p>
+
+<h2>Changes to this policy</h2>
+
+<p>If this policy changes, the updated version will be posted at this same address with a new date at the top. Continuing to use the app after a change means you accept the updated policy.</p>
+
+<div class="contact">
+  <h2 style="border-top:none;padding-top:0;margin-top:0;">Contact</h2>
+  <p>Questions about this policy, or requests about your data:</p>
+  <p><strong>contact@zeenithbase.com</strong><br>
+  Zeenith Base LLC, New Mexico, USA</p>
+</div>
+
+</div>
+</body>
+</html>
